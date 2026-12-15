@@ -17,6 +17,22 @@ Hands-on training in **Penetration Testing, Red Teaming, and Cybersecurity.**
 
 ![image](https://github.com/Ignitetechnologies/HackTheBox-CTF-Writeups/blob/master/HTB2.png?raw=true)
 
+## Android Device Setup (ADB)
+
+To connect an Android device to a computer with the Android Debug Bridge (ADB):
+
+1. Install **Android SDK Platform-Tools** from the [official Android developer site](https://developer.android.com/tools/releases/platform-tools) and make sure `adb` is available in your terminal.
+2. On the device, open **Settings → About phone** and tap **Build number** seven times to enable Developer options. The menu names may vary by device.
+3. In **Settings → Developer options**, enable **USB debugging**.
+4. Connect the device over USB, unlock it, and approve the computer's debugging authorization prompt only if you trust that computer.
+5. Confirm the connection from a terminal:
+
+   ```sh
+   adb devices
+   ```
+
+   The device should appear with the status `device`. If it shows `unauthorized`, unlock the device and accept the prompt. Turn off USB debugging when you no longer need it, and revoke debugging authorizations on shared devices.
+
 | No. | Machine Name | Operating System | Difficulty |
 |-----|--------------|------------------|------------------|
 | 1.	| [Access](https://www.hackingarticles.in/hack-the-box-access-walkthrough/)|Windows|Easy|
